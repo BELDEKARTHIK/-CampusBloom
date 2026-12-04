@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-body bg-bloom-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 dark:bg-slate-900/60 backdrop-blur-xl border border-white/40 dark:border-slate-700/50 rounded-xl3 shadow-glass;
+  }
+
+  .btn-primary {
+    @apply bg-bloom-gradient text-white font-semibold px-5 py-2.5 rounded-xl shadow-md hover:shadow-glow hover:scale-[1.02] active:scale-[0.98] transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply bg-white/80 dark:bg-slate-800 text-slate-700 dark:text-slate-100 font-semibold px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-white transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-800/80 focus:outline-none focus:ring-2 focus:ring-bloom-400 transition-all;
+  }
+
+  .page-title {
+    @apply text-2xl md:text-3xl font-bold text-slate-800 dark:text-white;
+  }
+
+  .page-subtitle {
+    @apply text-slate-500 dark:text-slate-400 mt-1;
+  }
+}
+
+/* Custom scrollbar for a polished feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(34, 195, 116, 0.4);
+  border-radius: 8px;
+}
+
+/* Sidebar nav: slim scrollbar so the menu scrolls inside the panel on short screens */
+.sidebar-nav::-webkit-scrollbar {
+  width: 4px;
+}
+.sidebar-nav {
+  scrollbar-width: thin;
+}
