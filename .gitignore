@@ -22,4 +22,9 @@
 
 # Operating system
 .DS_Store
+Thumbs.db/campusbloom_backup.sql
+
 Thumbs.db
+/campusbloom_backup.sql
+/ca.pem
+/bloom_backup.sql
